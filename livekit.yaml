@@ -3,7 +3,7 @@ port: 7880
 
 rtc:
   port_range_start: 50000
-  port_range_end: 60000
+  port_range_end: 50200
   tcp_port: 7881
   node_ip: 2.25.192.154
   use_external_ip: true
@@ -11,10 +11,9 @@ rtc:
   allow_tcp_fallback: true
 
 keys:
-  # Put a strong key here before using this in production.
-  "livego_key": "CHANGE_ME_STRONG_KEY"
+  "devkey": "3349efe2d67e37190cd52da6e3bd8988b2369db613fbde0ae6c9699f55c31af7"
 
 webhook:
   urls:
-    - "https://api.livego.lat/api/webhooks"
-  api_key: "livego_key"
+    - "https://livego.lat/api/webhooks"
+  api_key: "devkey"
